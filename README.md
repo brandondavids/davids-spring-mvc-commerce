@@ -24,7 +24,7 @@ org.thymeleaf.exceptions.TemplateInputException: Error resolving template [produ
 | /greet/Ani                   | "Halo, Ani!"               |
 | /greet/Ani/detail            | "Halo, Ani!"               |
 | /greet/Ani/detail?lang=EN    | "Hello, Ani!"              |
-
+\
 **Pertanyaan:**
 - URL mana yang pakai `@RequestParam`? **/greet**
 - URL mana yang pakai `@PathVariable`? **/greet/{name}**
