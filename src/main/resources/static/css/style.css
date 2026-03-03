@@ -6,32 +6,6 @@ body {
     flex-direction: column;
 }
 
-.container.main-content {
+.main-content {
     flex: 1;
-}
-
-.product-card {
-    transition: transform 0.2s;
-}
-
-.product-card:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
-
-.stock-low {
-    color: #dc3545;
-    font-weight: bold;
-}
-
-.stock-ok {
-    color: #198754;
-}
-
-.search-form {
-    max-width: 400px;
-}
-
-.category-badge {
-    font-size: 0.85rem;
 }
